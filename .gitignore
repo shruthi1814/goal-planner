@@ -1,0 +1,25 @@
+# virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# builds / misc
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets (never commit)
+.streamlit/secrets.toml
